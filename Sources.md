@@ -8,3 +8,6 @@
 [MediatR](https://github.com/jbogard/MediatR)
 
 [EventStoreDB](https://developers.eventstore.com/clients/grpc/)
+
+# Github Actions and CI/CD
+[Staging Deployment Structure](https://blog.jannikwempe.com/github-actions-trunk-based-development)
